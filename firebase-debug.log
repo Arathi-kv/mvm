@@ -1,0 +1,85 @@
+[debug] [2025-11-01T11:10:18.033Z] ----------------------------------------------------------------------
+[debug] [2025-11-01T11:10:18.038Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\arath\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-11-01T11:10:18.039Z] CLI Version:   14.23.0
+[debug] [2025-11-01T11:10:18.039Z] Platform:      win32
+[debug] [2025-11-01T11:10:18.039Z] Node Version:  v22.14.0
+[debug] [2025-11-01T11:10:18.040Z] Time:          Sat Nov 01 2025 16:40:18 GMT+0530 (India Standard Time)
+[debug] [2025-11-01T11:10:18.040Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-01T11:10:18.045Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\laragon\www\mvmschool-main
+
+Before we get started, keep in mind:
+
+  * You are currently outside your home directory
+
+[debug] [2025-11-01T11:10:18.800Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2025-11-01T11:10:18.802Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-11-01T11:10:26.258Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-01T11:10:26.259Z] > authorizing via signed-in user (arathi@signroots.com)
+[debug] [2025-11-01T11:10:26.263Z] Checked if tokens are valid: false, expires at: 1761809967020
+[debug] [2025-11-01T11:10:26.264Z] Checked if tokens are valid: false, expires at: 1761809967020
+[debug] [2025-11-01T11:10:26.265Z] > refreshing access token with scopes: []
+[debug] [2025-11-01T11:10:26.271Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-11-01T11:10:26.271Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-01T11:10:26.516Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-11-01T11:10:26.517Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-11-01T11:10:26.556Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/mvmrhss-react [none]
+[debug] [2025-11-01T11:10:26.999Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/mvmrhss-react 200
+[debug] [2025-11-01T11:10:26.999Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/mvmrhss-react {"projectId":"mvmrhss-react","projectNumber":"935846122837","displayName":"mvmrhss","name":"projects/mvmrhss-react","resources":{"hostingSite":"mvmrhss-react"},"state":"ACTIVE","etag":"1_d202ee27-8ae2-4b49-a23d-c1853ee17eaa"}
+[info] i  Using project mvmrhss-react (mvmrhss) . 
+[info] 
+=== Hosting Setup
+[debug] [2025-11-01T11:10:27.046Z] Checked if tokens are valid: true, expires at: 1761999025517
+[debug] [2025-11-01T11:10:27.046Z] Checked if tokens are valid: true, expires at: 1761999025517
+[debug] [2025-11-01T11:10:27.047Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/mvmrhss-react [none]
+[debug] [2025-11-01T11:10:27.412Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/mvmrhss-react 200
+[debug] [2025-11-01T11:10:27.413Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/mvmrhss-react {"projectId":"mvmrhss-react","projectNumber":"935846122837","displayName":"mvmrhss","name":"projects/mvmrhss-react","resources":{"hostingSite":"mvmrhss-react"},"state":"ACTIVE","etag":"1_d202ee27-8ae2-4b49-a23d-c1853ee17eaa"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[info] 
+[info] i  Didn't detect a .git folder. Assuming C:\laragon\www\mvmschool-main is the project root. 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=529836722&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
+[debug] [2025-11-01T11:11:53.708Z] >>> [apiv2][query] POST https://github.com/login/oauth/access_token [none]
+[debug] [2025-11-01T11:11:53.710Z] >>> [apiv2][body] POST https://github.com/login/oauth/access_token [stream]
+[debug] [2025-11-01T11:11:54.257Z] <<< [apiv2][status] POST https://github.com/login/oauth/access_token 200
+[debug] [2025-11-01T11:11:54.257Z] <<< [apiv2][body] POST https://github.com/login/oauth/access_token {"access_token":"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","token_type":"bearer","scope":"read:user,repo"}
+[debug] [2025-11-01T11:11:54.333Z] >>> [apiv2][query] GET https://api.github.com/user [none]
+[debug] [2025-11-01T11:11:54.810Z] <<< [apiv2][status] GET https://api.github.com/user 200
+[debug] [2025-11-01T11:11:54.810Z] <<< [apiv2][body] GET https://api.github.com/user {"login":"Arathi-kv","id":206499514,"node_id":"U_kgDODE7uug","avatar_url":"https://avatars.githubusercontent.com/u/206499514?v=4","gravatar_id":"","url":"https://api.github.com/users/Arathi-kv","html_url":"https://github.com/Arathi-kv","followers_url":"https://api.github.com/users/Arathi-kv/followers","following_url":"https://api.github.com/users/Arathi-kv/following{/other_user}","gists_url":"https://api.github.com/users/Arathi-kv/gists{/gist_id}","starred_url":"https://api.github.com/users/Arathi-kv/starred{/owner}{/repo}","subscriptions_url":"https://api.github.com/users/Arathi-kv/subscriptions","organizations_url":"https://api.github.com/users/Arathi-kv/orgs","repos_url":"https://api.github.com/users/Arathi-kv/repos","events_url":"https://api.github.com/users/Arathi-kv/events{/privacy}","received_events_url":"https://api.github.com/users/Arathi-kv/received_events","type":"User","user_view_type":"private","site_admin":false,"name":"Arathi","company":null,"blog":"","location":null,"email":"arathi@signroots.com","hireable":null,"bio":"Web Developer","twitter_username":null,"notification_email":"arathi@signroots.com","public_repos":16,"public_gists":0,"followers":0,"following":0,"created_at":"2025-04-07T05:03:25Z","updated_at":"2025-10-29T07:47:58Z","private_gists":0,"total_private_repos":7,"owned_private_repos":7,"disk_usage":905660,"collaborators":2,"two_factor_authentication":false,"plan":{"name":"free","space":976562499,"collaborators":0,"private_repos":10000}}
+[info] 
+[info] +  Success! Logged into GitHub as Arathi-kv 
+[info] 
+[debug] [2025-11-01T11:12:29.507Z] >>> [apiv2][query] GET https://api.github.com/repos/repository/actions/secrets/public-key type=owner
+[debug] [2025-11-01T11:12:29.858Z] <<< [apiv2][status] GET https://api.github.com/repos/repository/actions/secrets/public-key 404
+[debug] [2025-11-01T11:12:29.859Z] <<< [apiv2][body] GET https://api.github.com/repos/repository/actions/secrets/public-key {"message":"Not Found","documentation_url":"https://docs.github.com/rest","status":"404"}
+[info] 
+[info] 
+[error] !  The provided authorization cannot be used with this repository. If this repository is in an organization, did you remember to grant access? 
+[info] 
+[info] i  Action required: Visit this URL to ensure access has been granted to the appropriate organization(s) for the Firebase CLI GitHub OAuth App: 
+[info] https://github.com/settings/connections/applications/89cf50f02ac6aaed3484
+[info] 
